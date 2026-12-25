@@ -45,31 +45,102 @@
       <div class="social-links"><a class="btn btn-gold" href="https://www.youtube.com/@UHURUHEALINGCENTERCHURCH-p1h" target="_blank" rel="noopener">MORE ON YOUTUBE ↗</a><a class="btn btn-outline-light" href="https://www.tiktok.com/@uhuruhealingcentr4" target="_blank" rel="noopener">FOLLOW ON TIKTOK ↗</a></div>
     </div></section>
 
-    <section class="gallery section-light"><div class="section-wrap"><div class="section-heading"><p class="eyebrow dark">OUR CHURCH FAMILY</p><h2>Moments at <em>Uhuru</em></h2></div><div class="gallery-grid"><img src="images/worship.webp" alt="Church worship gathering"><img src="images/congregation.png" alt="congregation"></div></div></section>
-
-    <a href="#gallery">Gallery</a>
-
     <section class="gallery-section" id="gallery">
   <div class="gallery-container">
+
     <p class="eyebrow">OUR MEMORIES</p>
     <h2>Life at Uhuru Healing Center</h2>
     <p>Moments of worship, praise and fellowship.</p>
 
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="images/worship.webp" alt="Church worship">
-        <h3>Worship & Praise</h3>
-      </div>
+    <div class="upload-box">
+      <h3>Share Your Church Pictures</h3>
+      <p>Have a picture from a church service or event? Share it with our church family.</p>
 
-      <div class="gallery-item">
-        <img src="images/pastor-portrait.png" alt="Church pastor">
-        <h3>Church Leadership</h3>
-      </div>
+      <form id="churchUploadForm">
+        <input
+          type="file"
+          id="churchPhotos"
+          accept="image/jpeg,image/png,image/webp"
+          multiple
+          required
+        >
+
+        <button type="submit" id="uploadButton">
+          <i class="fas fa-cloud-upload-alt"></i>
+          Upload Pictures
+        </button>
+      </form>
+
+      <p id="uploadStatus" aria-live="polite"></p>
     </div>
+
+    <h3 class="uploaded-heading">Our Church Gallery</h3>
+
+    <div class="gallery-grid" id="liveChurchGallery">
+      <p>Loading church pictures...</p>
+    </div>
+
   </div>
 </section>
-    <section class="visit-banner" id="visit"><div class="section-wrap visit-content"><p class="eyebrow">YOU ARE WELCOME HERE</p><h2>We welcome you.</h2><p>Reach out to the church for directions, service details or prayer.</p><a class="btn btn-gold" href="https://wa.me/256756005782?text=Hello%20Uhuru%20Healing%20Center%20Church%2C%20I%20would%20like%20to%20plan%20a%20visit." target="_blank" rel="noopener">CHAT WITH US ON WHATSAPP ↗</a></div></section>
 
+<style>
+.upload-box {
+  background: #f5f1e8;
+  padding: 25px;
+  margin: 30px 0;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.upload-box h3,
+.uploaded-heading {
+  color: #142b49;
+}
+
+.upload-box input {
+  display: block;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.upload-box button {
+  background: #c99b45;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.upload-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#uploadStatus {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#liveChurchGallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+#liveChurchGallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.uploaded-heading {
+  margin: 35px 0 20px;
+}
+</style>
   
 
 <div class="social-links">
