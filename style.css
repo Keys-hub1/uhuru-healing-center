@@ -7,62 +7,73 @@ html, body {
     overflow-x: hidden;
 }
 
-<style>
-.upload-box {
-  background: #f5f1e8;
-  padding: 25px;
-  margin: 30px 0;
-  border-radius: 12px;
+/* UHURU CHURCH GALLERY */
+.gallery-section {
+  padding: 80px 7%;
+  background: #ffffff;
   text-align: center;
 }
 
-.upload-box h3,
-.uploaded-heading {
-  color: #142b49;
+.gallery-heading span {
+  color: #142b50;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 13px;
 }
 
-.upload-box input {
-  display: block;
-  max-width: 100%;
-  margin: 20px auto;
-  padding: 10px;
+.gallery-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #102747;
+  margin: 12px 0;
 }
 
-.upload-box button {
-  background: #c99b45;
-  color: white;
-  border: none;
-  padding: 14px 25px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: bold;
+.gallery-heading p {
+  color: #555;
+  margin-bottom: 35px;
 }
 
-.upload-box button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-#uploadStatus {
-  margin-top: 15px;
-  font-weight: bold;
-}
-
-#liveChurchGallery {
+.gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 }
 
-#liveChurchGallery img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
+.gallery-item {
+  height: 260px;
+  overflow: hidden;
   border-radius: 10px;
+  background: #eef2f7;
+  border: 2px solid #e3eaf2;
 }
 
-.uploaded-heading {
-  margin: 35px 0 20px;
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .gallery-item {
+    height: 170px;
+  }
+
+  .gallery-heading h2 {
+    font-size: 30px;
+  }
+}
+
 }
 </style>
 .social-links a {
