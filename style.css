@@ -7,6 +7,103 @@ html, body {
     overflow-x: hidden;
 }
 
+/* CHURCH VIDEOS */
+
+.church-videos {
+  padding: 80px 7%;
+  background: #f4f7fb;
+  text-align: center;
+}
+
+.videos-heading span,
+.live-heading span {
+  color: #173c68;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.videos-heading h2,
+.live-heading h2 {
+  color: #102747;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.videos-heading p,
+.live-heading p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.video-card {
+  background: white;
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(16,39,71,.09);
+}
+
+.video-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 7px;
+  display: block;
+}
+
+/* LIVE SERVICES */
+
+.live-section {
+  padding: 75px 7%;
+  background: white;
+  text-align: center;
+}
+
+.live-heading {
+  max-width: 750px;
+  margin: auto;
+}
+
+.live-button {
+  display: inline-block;
+  background: #102747;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.live-button:hover {
+  background: #234d7e;
+}
+
+@media (max-width: 750px) {
+  .videos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .videos-heading h2,
+  .live-heading h2 {
+    font-size: 29px;
+  }
+}
+
 /* UHURU CHURCH GALLERY */
 .gallery-section {
   padding: 80px 7%;
